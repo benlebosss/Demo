@@ -53,7 +53,8 @@ h1,h2,h3{font-family:"Fraunces",serif;font-weight:600;font-variation-settings:"o
 .seal::after{content:"";position:absolute;bottom:13px;left:50%;width:18px;height:2px;transform:translateX(-50%);background:linear-gradient(90deg,var(--verde) 33%,var(--carta) 33% 66%,var(--rosso) 66%)}
 .brand-name{font-family:"Fraunces",serif;font-size:20px;line-height:1.05}
 .brand-name i{color:var(--oro)}
-.hero h1{font-size:clamp(40px,4.6vw,76px);line-height:1.02;margin:0 0 var(--s3)}
+.hero h1 .town{white-space:nowrap}
+.hero h1{font-size:clamp(31px,4.2vw,72px);line-height:1.02;margin:0 0 var(--s3)}
 .hero h1 span{display:block}
 .hero-lede{font-size:19px;line-height:1.55;color:#d6cab6;max-width:36ch}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--s4)}
@@ -238,7 +239,7 @@ section[id]{scroll-margin-top:76px}
 <header class="hero" id="top">
   <div class="hero-copy">
     <div>
-      <h1><span>La petite Italie</span><span>de Saint-Germain-en-Laye</span></h1>
+      <h1><span>La petite Italie</span><span>de <span class="town">Saint-Germain-en-Laye</span></span></h1>
       <p class="hero-lede">Pinsa romana, lasagnes, arancini et charcuterie italienne, préparés par une famille italienne au 5 rue de la République.</p>
       <div class="actions">
         <a class="btn btn-oro" href="tel:+33130870188">Appeler pour commander</a>
