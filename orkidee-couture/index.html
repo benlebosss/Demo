@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Orkidee Couture — Retouches à Saint-Germain-en-Laye</title>
+<meta name="description" content="Retouches et couture au 12 rue de Pontoise, Saint-Germain-en-Laye, depuis 2002. Ourlets, ajustements, retouches invisibles.">
+<meta property="og:title" content="Orkidee Couture — Retouches à Saint-Germain-en-Laye">
+<meta property="og:description" content="L'atelier de retouches de la rue de Pontoise, depuis 2002.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Familjen+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Orkidee Couture","telephone":"+33130615316","address":{"@type":"PostalAddress","streetAddress":"12 rue de Pontoise","postalCode":"78100","addressLocality":"Saint-Germain-en-Laye","addressCountry":"FR"},"openingHours":["Mo 12:00-19:30","Tu-Sa 09:00-19:30"],"foundingDate":"2002"}
+</script>
+<style>
+:root{
+  --paper:#f3ede2;
+  --paper-2:#e9e0cf;
+  --ink:#1f1d1a;
+  --ink-soft:#4a453d;
+  --thread:#b5301c;
+  --denim:#22304a;
+  --chalk:#f7f3ea;
+  --ease:cubic-bezier(0.16,1,0.3,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:"Familjen Grotesk",sans-serif;
+  font-size:17px;
+  line-height:1.6;
+  overflow-x:hidden;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.35;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .3 0 0 0 0 .25 0 0 0 .18 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+a{color:inherit}
+.demo-bar{
+  position:sticky;top:0;z-index:60;
+  background:var(--ink);color:var(--chalk);
+  font-size:13px;letter-spacing:.02em;text-align:center;padding:8px 16px;
+}
+.demo-bar strong{color:#f0b9ae;font-weight:500}
+.wrap{width:min(1240px,92vw);margin-inline:auto}
+.serif{font-family:"Instrument Serif",serif;font-weight:400}
+
+.hero{
+  display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(24px,5vw,72px);
+  align-items:end;padding:clamp(48px,9vw,120px) 0 clamp(40px,6vw,80px);
+}
+.kicker{
+  display:inline-flex;align-items:center;gap:12px;
+  font-size:13px;text-transform:uppercase;letter-spacing:.18em;color:var(--ink-soft);
+}
+.kicker::before{content:"";width:42px;border-top:2px dashed var(--thread)}
+h1{
+  font-family:"Instrument Serif",serif;font-weight:400;
+  font-size:clamp(64px,11vw,168px);line-height:.86;letter-spacing:-.02em;
+  margin:22px 0 28px;text-wrap:balance;
+}
+h1 em{font-style:italic;color:var(--thread);display:block;padding-left:.6em}
+h1 .w{display:inline-block;opacity:0;transform:translateY(40%);animation:rise 1.1s var(--ease) forwards}
+h1 .w:nth-child(2){animation-delay:.12s}
+.lede{font-size:clamp(18px,1.6vw,21px);max-width:34ch;color:var(--ink-soft);opacity:0;animation:fade 1s var(--ease) .45s forwards}
+.lede b{color:var(--ink);font-weight:500}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px;opacity:0;animation:fade 1s var(--ease) .6s forwards}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:16px 26px;border-radius:999px;text-decoration:none;font-weight:500;
+  transition:transform .4s var(--ease),background-color .3s,color .3s;
+}
+.btn:hover{transform:translateY(-3px)}
+.btn:focus-visible{outline:3px solid var(--thread);outline-offset:3px}
+.btn-main{background:var(--thread);color:var(--chalk);box-shadow:0 10px 30px -12px rgba(181,48,28,.7)}
+.btn-ghost{border:1.5px solid var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--chalk)}
+
+.pattern{position:relative;aspect-ratio:4/5;opacity:0;animation:fade 1.2s var(--ease) .3s forwards}
+.pattern svg{width:100%;height:100%;overflow:visible}
+.pattern .cut{fill:none;stroke:var(--ink);stroke-width:1.4}
+.pattern .stitch{fill:none;stroke:var(--thread);stroke-width:1.6;stroke-dasharray:7 6}
+.pattern .draw{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.6s var(--ease) .5s forwards}
+.pattern text{font-family:"Familjen Grotesk",sans-serif;font-size:11px;letter-spacing:.12em;fill:var(--ink-soft);text-transform:uppercase}
+.pattern .big{font-family:"Instrument Serif",serif;font-size:26px;letter-spacing:0;text-transform:none;font-style:italic;fill:var(--thread)}
+.tag{
+  position:absolute;right:-6px;bottom:14%;
+  background:var(--denim);color:var(--chalk);padding:14px 18px 14px 26px;
+  font-size:14px;line-height:1.35;transform:rotate(-4deg);
+  clip-path:polygon(14px 0,100% 0,100% 100%,14px 100%,0 50%);
+  box-shadow:0 18px 30px -18px rgba(34,48,74,.8);
+}
+.tag b{font-family:"Instrument Serif",serif;font-size:30px;font-weight:400;display:block}
+
+.tape{
+  background:#e8c45a;color:var(--ink);position:relative;overflow:hidden;
+  transform:rotate(-1.6deg) scaleX(1.06);margin:clamp(10px,3vw,30px) 0;
+  box-shadow:0 14px 30px -20px rgba(31,29,26,.6);
+}
+.tape .ticks{
+  height:22px;
+  background-image:
+    repeating-linear-gradient(90deg,var(--ink) 0 1.5px,transparent 1.5px 60px),
+    repeating-linear-gradient(90deg,var(--ink) 0 1px,transparent 1px 12px);
+  background-size:auto 22px,auto 10px;background-repeat:repeat-x;
+  opacity:.75;
+}
+.tape .track{display:flex;width:max-content;animation:slide 38s linear infinite}
+.tape span{font-family:"Instrument Serif",serif;font-size:clamp(26px,3.4vw,40px);padding:10px 28px;white-space:nowrap}
+.tape span i{color:var(--thread);font-style:normal;padding-left:28px}
+
+section{position:relative}
+.label{font-size:13px;text-transform:uppercase;letter-spacing:.18em;color:var(--thread);margin-bottom:18px;display:block}
+h2{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(42px,6vw,84px);line-height:.95;letter-spacing:-.01em;text-wrap:balance}
+
+.services{padding:clamp(80px,11vw,150px) 0 clamp(60px,8vw,110px)}
+.services-head{display:grid;grid-template-columns:1fr 1.4fr;gap:40px;align-items:end;margin-bottom:56px}
+.services-head p{color:var(--ink-soft);max-width:44ch;justify-self:end}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:minmax(150px,auto);gap:16px}
+.cell{
+  position:relative;padding:28px;border:1.5px solid var(--ink);background:var(--paper);
+  display:flex;flex-direction:column;justify-content:space-between;
+}
+.cell::after{content:"";position:absolute;inset:8px;border:1.5px dashed rgba(181,48,28,.45);pointer-events:none}
+.cell h3{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(28px,2.6vw,38px);line-height:1}
+.cell p{color:var(--ink-soft);font-size:16px;margin-top:10px;max-width:36ch}
+.cell .n{font-size:13px;letter-spacing:.16em;color:var(--ink-soft)}
+.c1{grid-column:span 4;grid-row:span 2;background:var(--denim);color:var(--chalk);border-color:var(--denim)}
+.c1::after{border-color:rgba(232,196,90,.6)}
+.c1 h3{font-size:clamp(44px,5vw,76px)}
+.c1 p,.c1 .n{color:#cfd6e3}
+.c1 svg{position:absolute;right:28px;top:28px;width:min(38%,220px);opacity:.9}
+.c2{grid-column:span 2}
+.c3{grid-column:span 2;background:var(--paper-2)}
+.c4{grid-column:span 3}
+.c5{grid-column:span 3;background:var(--thread);color:var(--chalk);border-color:var(--thread)}
+.c5::after{border-color:rgba(247,243,234,.5)}
+.c5 p,.c5 .n{color:#f6d9d2}
+
+.voice{background:var(--ink);color:var(--chalk);padding:clamp(90px,12vw,170px) 0;clip-path:polygon(0 4vw,100% 0,100% calc(100% - 4vw),0 100%);margin:20px 0}
+.voice-grid{display:grid;grid-template-columns:.8fr 2fr;gap:clamp(30px,6vw,90px);align-items:start}
+.score{font-family:"Instrument Serif",serif;font-size:clamp(90px,13vw,190px);line-height:.8;color:#e8c45a}
+.score small{display:block;font-family:"Familjen Grotesk",sans-serif;font-size:14px;letter-spacing:.16em;text-transform:uppercase;color:#bdb6a8;margin-top:18px;line-height:1.5}
+blockquote{font-family:"Instrument Serif",serif;font-size:clamp(32px,4.2vw,60px);line-height:1.08;text-wrap:balance}
+blockquote em{color:#f0b9ae}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:56px}
+.quotes p{border-top:1.5px dashed rgba(247,243,234,.35);padding-top:18px;color:#d8d2c5;font-size:17px}
+.quotes span{display:block;margin-top:10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#8f887b}
+
+.visit{padding:clamp(80px,11vw,150px) 0}
+.visit-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(30px,5vw,70px)}
+.hours{margin-top:34px;border-top:1.5px solid var(--ink)}
+.hours div{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1.5px dashed rgba(31,29,26,.3);font-variant-numeric:tabular-nums}
+.hours div.off{color:#8a8377}
+.hours div.today{color:var(--thread);font-weight:500}
+.addr{font-family:"Instrument Serif",serif;font-size:clamp(28px,3vw,40px);line-height:1.1;margin-top:28px}
+.map{position:relative;min-height:440px;border:1.5px solid var(--ink);transform:rotate(1.2deg);box-shadow:-22px 22px 0 -2px var(--paper-2),-22px 22px 0 0 var(--ink)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.85) sepia(.25) contrast(1.05)}
+
+.final{padding:clamp(70px,10vw,130px) 0;text-align:left;border-top:1.5px solid var(--ink)}
+.final h2{font-size:clamp(52px,9vw,140px);max-width:12ch}
+.final h2 em{color:var(--thread)}
+footer{padding:36px 0 60px;font-size:14px;color:var(--ink-soft);display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;border-top:1.5px dashed rgba(31,29,26,.35)}
+
+.reveal{opacity:0;transform:translateY(46px);transition:opacity 1s var(--ease),transform 1.1s var(--ease)}
+.reveal.left{transform:translateX(-60px)}
+.reveal.scale{transform:scale(.92)}
+.reveal.clip{opacity:1;transform:none;clip-path:inset(0 100% 0 0);transition:clip-path 1.4s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.reveal.clip.in{clip-path:inset(0 0 0 0)}
+
+@keyframes rise{to{opacity:1;transform:none}}
+@keyframes fade{to{opacity:1}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+@media (max-width:900px){
+  .hero,.services-head,.voice-grid,.visit-grid,.quotes{grid-template-columns:1fr}
+  .services-head p{justify-self:start}
+  .pattern{max-width:420px;justify-self:center;width:100%}
+  .bento{grid-template-columns:1fr 1fr}
+  .c1{grid-column:span 2;grid-row:auto;min-height:340px}
+  .c2,.c3{grid-column:span 1}
+  .c4,.c5{grid-column:span 2}
+  .map{min-height:340px}
+}
+@media (max-width:520px){
+  .c2,.c3{grid-column:span 2}
+  .c1 svg{display:none}
+  h1 em{padding-left:.3em}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  h1 .w,.lede,.ctas,.pattern,.reveal{opacity:1!important;transform:none!important;clip-path:none!important}
+  .pattern .draw{stroke-dashoffset:0}
+}
+</style>
+</head>
+<body>
+
+<div class="demo-bar">Maquette de démonstration non officielle, réalisée par <strong>Benoît Quaranta</strong> pour Orkidee Couture.</div>
+
+<main style="overflow-x:clip">
+<div class="wrap">
+  <header class="hero">
+    <div>
+      <span class="kicker">Retouches &amp; couture · Saint-Germain-en-Laye</span>
+      <h1><span class="w">Orkidee</span><em class="w">Couture</em></h1>
+      <p class="lede">L'atelier de retouches de la <b>rue de Pontoise</b>, depuis 2002. On ajuste, on raccourcit, on reprend — et ça ne se voit pas.</p>
+      <div class="ctas">
+        <a class="btn btn-main" href="tel:+33130615316">Appeler l'atelier · 01 30 61 53 16</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Orkidee+Couture+12+rue+de+Pontoise+78100+Saint-Germain-en-Laye" target="_blank" rel="noopener">Itinéraire</a>
+      </div>
+    </div>
+    <div class="pattern" aria-hidden="true">
+      <svg viewBox="0 0 360 450">
+        <path class="cut draw" d="M120 40 L150 30 Q180 60 210 30 L240 40 L320 90 L300 150 L262 132 L262 400 L98 400 L98 132 L60 150 L40 90 Z"/>
+        <path class="stitch draw" d="M126 52 L151 44 Q180 72 209 44 L234 52 L306 96 L292 136 L250 118 L250 388 L110 388 L110 118 L68 136 L54 96 Z"/>
+        <path class="cut draw" d="M180 62 L180 400"/>
+        <path class="stitch" d="M98 250 L262 250"/>
+        <line x1="20" y1="400" x2="20" y2="40" class="cut"/>
+        <line x1="14" y1="40" x2="26" y2="40" class="cut"/>
+        <line x1="14" y1="400" x2="26" y2="400" class="cut"/>
+        <text x="-250" y="12" transform="rotate(-90)">longueur dos · 72 cm</text>
+        <text x="110" y="428">ourlet · 3 cm</text>
+        <text x="196" y="236">pince</text>
+        <text class="big" x="190" y="300">sur mesure</text>
+        <circle cx="180" cy="160" r="4" fill="#b5301c"/>
+        <circle cx="180" cy="200" r="4" fill="#b5301c"/>
+      </svg>
+      <div class="tag"><b>Depuis 2002</b>à Saint-Germain-en-Laye</div>
+    </div>
+  </header>
+</div>
+
+<div class="tape" aria-hidden="true">
+  <div class="ticks"></div>
+  <div class="track">
+    <span>Ourlets<i>✂</i></span><span>Jeans<i>✂</i></span><span>Vestes ajustées<i>✂</i></span><span>Retouches invisibles<i>✂</i></span><span>Vêtements de marque<i>✂</i></span>
+    <span>Ourlets<i>✂</i></span><span>Jeans<i>✂</i></span><span>Vestes ajustées<i>✂</i></span><span>Retouches invisibles<i>✂</i></span><span>Vêtements de marque<i>✂</i></span>
+  </div>
+  <div class="ticks"></div>
+</div>
+
+<section class="services wrap" id="atelier">
+  <div class="services-head">
+    <div class="reveal left">
+      <span class="label">L'atelier</span>
+      <h2>Vos vêtements,<br>à votre mesure.</h2>
+    </div>
+    <p class="reveal">Un pantalon trop long, une veste qui tombe mal, une pièce de marque à laquelle on tient : on regarde avec vous ce qui est faisable, on mesure, et on vous dit quand repasser.</p>
+  </div>
+  <div class="bento">
+    <article class="cell c1 reveal scale">
+      <svg viewBox="0 0 200 200" aria-hidden="true"><path d="M60 10 L140 10 L150 190 L110 190 L100 70 L90 190 L50 190 Z" fill="none" stroke="#e8c45a" stroke-width="2"/><path d="M50 172 L150 172" stroke="#e8c45a" stroke-width="2" stroke-dasharray="6 5"/></svg>
+      <span class="n">01</span>
+      <div>
+        <h3>Ourlets &amp; jeans</h3>
+        <p>Pantalons, jeans, robes : la bonne longueur, avec une finition propre qui respecte le tissu d'origine.</p>
+      </div>
+    </article>
+    <article class="cell c2 reveal">
+      <span class="n">02</span>
+      <div><h3>Vestes</h3><p>Manches, épaules, tombé : on ajuste pour que la veste vous aille vraiment.</p></div>
+    </article>
+    <article class="cell c3 reveal">
+      <span class="n">03</span>
+      <div><h3>Retouches invisibles</h3><p>Le travail qu'on remarque à peine, c'est celui qui est réussi.</p></div>
+    </article>
+    <article class="cell c4 reveal">
+      <span class="n">04</span>
+      <div><h3>Vêtements de marque</h3><p>Des pièces qui comptent, traitées avec le soin qu'elles demandent.</p></div>
+    </article>
+    <article class="cell c5 reveal">
+      <span class="n">05</span>
+      <div><h3>Et tout le reste</h3><p>Une retouche qui ne figure pas ici ? Passez la montrer au comptoir, ou appelez avant.</p></div>
+    </article>
+  </div>
+</section>
+
+<section class="voice" id="avis">
+  <div class="wrap voice-grid">
+    <div class="score reveal">4,9<small>sur 5 · plus de 60 avis Google</small></div>
+    <div>
+      <blockquote class="reveal clip">Un travail <em>minutieux</em>, rapide, et un accueil où l'on se sent <em>comme chez des amis.</em></blockquote>
+      <div class="quotes">
+        <p class="reveal">Un jean raccourci et une veste reprise : résultat parfait, délais tenus, prix raisonnables.<span>Avis Google</span></p>
+        <p class="reveal">Des finitions soignées, des ajustements précis et une vraie attention au détail, à chaque passage.<span>Avis Google</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="visit wrap" id="venir">
+  <div class="visit-grid">
+    <div class="reveal left">
+      <span class="label">Passer à l'atelier</span>
+      <h2>Horaires</h2>
+      <div class="hours" id="hours">
+        <div data-d="1"><span>Lundi</span><span>12:00 – 19:30</span></div>
+        <div data-d="2"><span>Mardi</span><span>9:00 – 19:30</span></div>
+        <div data-d="3"><span>Mercredi</span><span>9:00 – 19:30</span></div>
+        <div data-d="4"><span>Jeudi</span><span>9:00 – 19:30</span></div>
+        <div data-d="5"><span>Vendredi</span><span>9:00 – 19:30</span></div>
+        <div data-d="6"><span>Samedi</span><span>9:00 – 19:30</span></div>
+        <div data-d="0" class="off"><span>Dimanche</span><span>Fermé</span></div>
+      </div>
+      <p class="addr">12 rue de Pontoise<br>78100 Saint-Germain-en-Laye</p>
+    </div>
+    <div class="map reveal scale">
+      <iframe title="Plan d'accès à Orkidee Couture" loading="lazy" src="https://maps.google.com/maps?q=Orkidee%20Couture%2C%2012%20rue%20de%20Pontoise%2C%2078100%20Saint-Germain-en-Laye&z=16&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="final wrap">
+  <span class="label">Une retouche à faire ?</span>
+  <h2 class="reveal clip">Passez, on <em>mesure.</em></h2>
+  <div class="ctas" style="opacity:1;animation:none">
+    <a class="btn btn-main" href="tel:+33130615316">01 30 61 53 16</a>
+    <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Orkidee+Couture+12+rue+de+Pontoise+78100+Saint-Germain-en-Laye" target="_blank" rel="noopener">Voir le plan</a>
+  </div>
+</section>
+
+<footer class="wrap">
+  <span>Orkidee Couture · 12 rue de Pontoise, 78100 Saint-Germain-en-Laye · 01 30 61 53 16</span>
+  <span>Maquette de démonstration non officielle — Benoît Quaranta</span>
+</footer>
+</main>
+
+<script>
+const today=new Date().getDay();
+const row=document.querySelector('#hours [data-d="'+today+'"]');
+if(row&&!row.classList.contains('off'))row.classList.add('today');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.18});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)});
+</script>
+</body>
+</html>
